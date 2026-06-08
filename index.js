@@ -171,7 +171,8 @@ async function init() {
 // If the agent sends "/startvideo", we trigger the video join (STEP-4).
 async function initMessaging(webex) {
   try {
-    appendSystemMessage("Concierge", "An Agent will be with you soon; please check back on this browser for assistance. Agent On Demand only accepts payments from authorized credit cards verified during flight check-in.");
+    // appendSystemMessage("Concierge", "An Agent will be with you soon; please check back on this browser for assistance. Agent On Demand only accepts payments from authorized credit cards verified during flight check-in.");
+    appendSystemMessage("Concierge", "An Agent will be with you soon; please check back on this browser for assistance.");
 
     await webex.messages.listen();
     console.log("[WxCC]: messages listening started");
